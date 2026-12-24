@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" role="img" aria-label="The RAG ritual: question, retrieve, LLM, answer" font-family="Georgia,'Times New Roman',serif">
+<style>
+.o{animation:o 24s linear infinite}
+.i{animation:o 16s linear infinite reverse}
+@keyframes o{to{transform:rotate(360deg)}}
+.d{stroke-dasharray:6 6;animation:d .8s linear infinite}
+@keyframes d{to{stroke-dashoffset:-12}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="800" height="210" rx="16" fill="#0b0610"/>
+<g transform="translate(100 105)" stroke="#f87171" fill="none"><circle class="o" r="76" stroke-width="2" stroke-dasharray="3 9 14 9"/><circle class="i" r="69" stroke-width="5" stroke-dasharray="2 12" opacity=".5"/><circle r="62" stroke-width="1.5"/><g stroke="none" text-anchor="middle"><text y="4" font-size="25" font-weight="700" fill="#fff7ed">Question</text><text y="28" font-size="17" font-style="italic" fill="#f87171">the summons</text></g></g>
+<path class="d" d="M178 105h44" stroke="#f87171" stroke-width="3"/>
+<g transform="translate(300 105)" stroke="#fbbf24" fill="none"><circle class="o" r="76" stroke-width="2" stroke-dasharray="3 9 14 9"/><circle class="i" r="69" stroke-width="5" stroke-dasharray="2 12" opacity=".5"/><circle r="62" stroke-width="1.5"/><g stroke="none" text-anchor="middle"><text y="4" font-size="25" font-weight="700" fill="#fff7ed">Retrieve</text><text y="28" font-size="17" font-style="italic" fill="#fbbf24">the archives</text></g></g>
+<path class="d" d="M378 105h44" stroke="#fbbf24" stroke-width="3"/>
+<g transform="translate(500 105)" stroke="#c084fc" fill="none"><circle class="o" r="76" stroke-width="2" stroke-dasharray="3 9 14 9"/><circle class="i" r="69" stroke-width="5" stroke-dasharray="2 12" opacity=".5"/><circle r="62" stroke-width="1.5"/><g stroke="none" text-anchor="middle"><text y="4" font-size="25" font-weight="700" fill="#fff7ed">LLM</text><text y="28" font-size="17" font-style="italic" fill="#c084fc">the oracle</text></g></g>
+<path class="d" d="M578 105h44" stroke="#c084fc" stroke-width="3"/>
+<g transform="translate(700 105)" stroke="#f87171" fill="none"><circle class="o" r="76" stroke-width="2" stroke-dasharray="3 9 14 9"/><circle class="i" r="69" stroke-width="5" stroke-dasharray="2 12" opacity=".5"/><circle r="62" stroke-width="1.5"/><g stroke="none" text-anchor="middle"><text y="4" font-size="25" font-weight="700" fill="#fff7ed">Answer</text><text y="28" font-size="17" font-style="italic" fill="#f87171">the prophecy</text></g></g>
+</svg>
