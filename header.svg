@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" role="img" aria-label="Abdul Wasay, AI and Full-Stack Engineer, beneath a blood moon" font-family="Georgia,'Times New Roman',serif">
+<style>
+.e{fill:#fb923c;animation:e 7s linear infinite}
+@keyframes e{0%{opacity:0}15%{opacity:.9}100%{opacity:0;transform:translate(35px,-300px)}}
+.w{fill:#fbbf24;animation:w 3s infinite}
+@keyframes w{40%{opacity:.4}55%{opacity:1}70%{opacity:.6}}
+.g{animation:g 6s ease-in-out infinite}
+@keyframes g{50%{opacity:.55}}
+.f{fill:#7f1d1d;opacity:.22;animation:f 16s ease-in-out infinite alternate}
+@keyframes f{to{transform:translateX(-120px)}}
+.r{font-size:25px;font-style:italic;fill:#fca5a5;opacity:0;animation:r 12s infinite}
+@keyframes r{0%{opacity:0}4%,21%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r:last-of-type{opacity:1}}
+</style>
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#07050d"/><stop offset=".65" stop-color="#1c0a18"/><stop offset="1" stop-color="#4a0d14"/></linearGradient>
+<radialGradient id="h"><stop offset=".35" stop-color="#dc2626" stop-opacity=".7"/><stop offset="1" stop-color="#dc2626" stop-opacity="0"/></radialGradient>
+<radialGradient id="m" cx=".35" cy=".3"><stop stop-color="#fecaca"/><stop offset=".5" stop-color="#ef4444"/><stop offset="1" stop-color="#7f1d1d"/></radialGradient>
+<linearGradient id="t" x2="0" y2="1"><stop stop-color="#fff7ed"/><stop offset="1" stop-color="#d6a56a"/></linearGradient>
+<clipPath id="c"><rect width="800" height="350" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="800" height="350" fill="url(#s)"/>
+<circle class="g" cx="640" cy="115" r="150" fill="url(#h)"/><circle cx="640" cy="115" r="68" fill="url(#m)"/>
+<g fill="#7f1d1d" opacity=".35"><circle cx="620" cy="100" r="11"/><circle cx="662" cy="132" r="15"/><circle cx="655" cy="85" r="7"/></g>
+<path d="M0 0q-5-9-16-6q5 3 5 8q6-3 11 3q5-6 11-3q0-5 5-8q-11-3-16 6z" fill="#050308"><animateMotion dur="14s" begin="-2s" repeatCount="indefinite" path="M840 60Q600 160 380 50T-40 90"/></path>
+<path d="M0 0q-5-9-16-6q5 3 5 8q6-3 11 3q5-6 11-3q0-5 5-8q-11-3-16 6z" fill="#050308"><animateMotion dur="19s" begin="-9s" repeatCount="indefinite" path="M840 130Q640 30 480 110T-40 40"/></path>
+<path d="M0 0q-5-9-16-6q5 3 5 8q6-3 11 3q5-6 11-3q0-5 5-8q-11-3-16 6z" fill="#050308"><animateMotion dur="16s" begin="-13s" repeatCount="indefinite" path="M840 90Q560 190 420 80T-40 30"/></path>
+<path fill="#0b0610" d="M430 350L500 290L525 285V225L541 185L557 225V250H585V175L601 120L617 175V245H645V215L661 170L677 215V285L720 280L800 310V350z"/>
+<rect class="w" x="538" y="238" width="5" height="10" rx="2"/><rect class="w" style="animation-delay:-.7s" x="598" y="190" width="5" height="10" rx="2"/><rect class="w" style="animation-delay:-1.4s" x="598" y="222" width="5" height="10" rx="2"/><rect class="w" style="animation-delay:-2.1s" x="658" y="228" width="5" height="10" rx="2"/><rect class="w" style="animation-delay:-2.8s" x="628" y="262" width="5" height="10" rx="2"/><rect class="w" style="animation-delay:-3.5s" x="568" y="266" width="5" height="10" rx="2"/>
+<path fill="#050308" d="M0 350V300Q90 270 190 302T400 306T600 300T800 318V350z"/>
+<path d="M443 312V246M430 246h26M443 246v-18" stroke="#a8a29e" stroke-width="4"/><circle cx="443" cy="225" r="4" fill="#dc2626"/>
+<ellipse class="f" cx="300" cy="320" rx="330" ry="26"/><ellipse class="f" cx="720" cy="310" rx="300" ry="22"/>
+<circle class="e" cx="261" cy="345" r="2" style="animation-duration:5s;animation-delay:-6s"/><circle class="e" cx="510" cy="345" r="1.5" style="animation-duration:5s;animation-delay:-1s"/><circle class="e" cx="40" cy="345" r="2" style="animation-duration:9s;animation-delay:-4s"/><circle class="e" cx="80" cy="345" r="1.5" style="animation-duration:9s;animation-delay:-8s"/><circle class="e" cx="388" cy="345" r="2" style="animation-duration:6s;animation-delay:-1s"/><circle class="e" cx="288" cy="345" r="1.5" style="animation-duration:5s;animation-delay:-4s"/><circle class="e" cx="316" cy="345" r="3" style="animation-duration:10s;animation-delay:-5s"/><circle class="e" cx="108" cy="345" r="3" style="animation-duration:7s;animation-delay:-6s"/><circle class="e" cx="538" cy="345" r="1.5" style="animation-duration:6s;animation-delay:-3s"/><circle class="e" cx="504" cy="345" r="2" style="animation-duration:5s;animation-delay:-8s"/><circle class="e" cx="741" cy="345" r="2" style="animation-duration:9s;animation-delay:-3s"/><circle class="e" cx="443" cy="345" r="2" style="animation-duration:9s;animation-delay:-4s"/>
+<text x="40" y="112" font-size="60" font-weight="700" fill="url(#t)">Abdul Wasay</text>
+<path d="M42 130H380" stroke="#b91c1c" stroke-width="2"/>
+<text x="40" y="164" font-size="25" fill="#e7e5e4">AI &amp; Full-Stack Engineer</text>
+<g><text class="r" x="40" y="206">Summoner of RAG chatbots</text><text class="r" style="animation-delay:3s" x="40" y="206">Binder of AI voice assistants</text><text class="r" style="animation-delay:6s" x="40" y="206">Forger of full-stack SaaS</text><text class="r" style="animation-delay:9s" x="40" y="206">Seeker of new AI magic</text></g></g>
+</svg>
