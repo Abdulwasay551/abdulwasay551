@@ -2,7 +2,7 @@
 
 > *Some hunt monsters. I hunt problems, and build the AI that slays them.*
 
-**AI & Full-Stack Engineer** from Lahore, Pakistan, with 2+ years of building AI systems, SaaS platforms and ERPs. I love working on new things in AI and turning ideas into working products.
+**AI & Full-Stack Engineer** from Lahore, Pakistan, with 3+ years of building AI systems, SaaS platforms and ERPs. I love working on new things in AI and turning ideas into working products.
 
 🏰 **Guild:** Software Engineer at Bit and Bytes LLC<br>
 📜 **Training:** BS in Artificial Intelligence, Islamia University Bahawalpur
