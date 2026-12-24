@@ -17,6 +17,10 @@
 Enterprise RAG chatbot that searches 500+ business documents, syncs knowledge from Google Sheets and works inside Google Chat.<br>
 `Vertex AI` `Cloud Run` `Firestore` `Vector search`
 
+**🕸️ [GraphRAG](https://github.com/Abdulwasay551/GraphRag)**<br>
+Answers questions from a knowledge graph with a local LLM, with an interactive view of the graph.<br>
+`FastAPI` `Neo4j` `Ollama` `D3.js`
+
 **🗣️ [AI Appointment System](https://github.com/Abdulwasay-bnb/AI-Appointment-System)**<br>
 AI booking assistant with voice, plus Google and Microsoft Calendar integration.<br>
 `Django` `LLM` `TTS/STT`
@@ -24,6 +28,14 @@ AI booking assistant with voice, plus Google and Microsoft Calendar integration.
 **👁️ [ChatAI](https://github.com/Abdulwasay-bnb/ChatAI)**<br>
 Lets businesses create AI chatbots and embed them on their websites.<br>
 `FastAPI` `OpenAI` `MySQL`
+
+**🛡️ [BNB_OPS_HUB](https://ems.bitandbytes.net)**<br>
+Employee management system with salary automation, an HR chatbot and face recognition check-in.<br>
+`Django` `Celery` `Llama 3` `DeepFace` `OpenCV`
+
+**📜 [AI Resume Analyzer](https://github.com/Abdulwasay551/AI-Resume-Analyzer)**<br>
+Scores resumes and matches candidates to jobs, with all AI running locally.<br>
+`FastAPI` `Ollama` `Tailwind`
 
 **🔥 [Email Warm-Up Pro](https://github.com/Abdulwasay551/Email-Warmup)**<br>
 Builds sender reputation with AI-generated email conversations.<br>
@@ -41,7 +53,6 @@ A full ERP with CRM, sales, inventory, accounting, HR and manufacturing.<br>
 |---|---|---|
 | **Socialtyze** | AI marketing videos with avatars and scripts | Django, Tailwind, AWS |
 | **APbuddy** | AI invoice validation with role-based workflows | Nuxt, NestJS, MySQL |
-| **BNB_OPS_HUB** | Employee system with an HR chatbot and face recognition check-in | Django, Llama 3, DeepFace, OpenCV |
 | **EmpireHQ** | Multi-tenant compliance platform with AI and billing | React, Supabase, Stripe |
 | **Storlytics** | Legacy app modernized with subscription payments | Django, React, Stripe |
 | **Car Rental Platform** | Bookings, billing, agreements and inspections | Django REST |
@@ -53,10 +64,10 @@ A full ERP with CRM, sales, inventory, accounting, HR and manufacturing.<br>
 
 | | |
 |---|---|
-| 🔮 **Sorcery** (AI) | RAG, LangGraph, OpenAI, Gemini, Vertex AI, Ollama, Hugging Face, YOLO, OpenCV |
+| 🔮 **Sorcery** (AI) | RAG, GraphRAG, LangGraph, OpenAI, Gemini, Vertex AI, Ollama, Hugging Face, YOLO, OpenCV |
 | ⚒️ **Forge** (backend) | Python, Django, FastAPI, Flask, NestJS, Celery, WebSockets |
 | 🎭 **Illusions** (frontend) | React, Next.js, Nuxt, HTMX, Tailwind |
-| 🗝️ **Vaults** (data) | PostgreSQL, pgvector, MySQL, Supabase, Firestore, Redis |
+| 🗝️ **Vaults** (data) | PostgreSQL, pgvector, Neo4j, MySQL, Supabase, Firestore, Redis |
 | 🏰 **Citadel** (cloud) | GCP, AWS, Docker, Cloud Run, GitHub Actions, Vercel |
 
 ## 🔥 The Path So Far
